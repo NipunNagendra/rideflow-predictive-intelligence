@@ -24,7 +24,7 @@ COLUMBIA_BBOX = {
     "lon_max": lon_max,
 }
 
-TIME_BUCKET_MINUTES = 10
+TIME_BUCKET_MINUTES = 60
 
 grid_resolution = 20
 GRID_ROWS = grid_resolution
